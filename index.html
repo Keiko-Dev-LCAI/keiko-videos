@@ -7,7 +7,8 @@
 <meta name="description" content="Plain-English videos about Lightchain AI, hosted by Keiko the Orca.">
 <meta property="og:title" content="Keiko Explains Lightchain">
 <meta property="og:description" content="Plain-English videos about Lightchain AI, hosted by Keiko the Orca.">
-<meta property="og:image" content="posters/ep17-part1.jpg">
+<meta property="og:image" content="https://keiko-dev-lcai.github.io/keiko-videos/posters/ep17-part1.jpg">
+<link rel="canonical" href="https://keiko-dev-lcai.github.io/keiko-videos/">
 <link rel="icon" href="assets/symbol.png">
 <style>
 @font-face{font-family:Inter;src:url(assets/Inter-Regular.ttf);font-weight:400}
@@ -37,6 +38,14 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
 .ep[hidden]{display:none}
 .tag.x{background:linear-gradient(90deg,#DD00AC,#EE11FB)}
 @media(min-width:1100px){main{grid-template-columns:1fr 1fr}main .ep.lead{grid-column:1/-1}}
+/* watch pages */
+.thumb{display:block;position:relative}
+.thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+.thumb::after{content:"\25B6";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;display:grid;place-items:center;padding-left:6px;font-size:30px;color:#fff;background:linear-gradient(90deg,#5B4BFF,#DD00AC)}
+.info h2 a{color:#fff;text-decoration:none}
+.info h2 a:hover,.info h2 a:focus{text-decoration:underline}
+.yt{display:inline-block;margin-top:14px;font-weight:700;color:#fff;text-decoration:none;background:linear-gradient(90deg,#5B4BFF,#DD00AC);border-radius:99px;padding:9px 20px}
+/* end watch pages */
 </style>
 </head>
 <body>
@@ -50,6 +59,7 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
   <div>
     <h1>Keiko Explains <span>Lightchain</span></h1>
     <p>The nerdy stuff, in plain English. Short videos hosted by Keiko the Orca: the Explains series plus fun extras. New videos added here as they come out.</p>
+    <a class="yt" href="https://www.youtube.com/@KeikoDevLCAI" target="_blank" rel="noopener">KeikoDev on YouTube</a>
   </div>
 </section>
 
@@ -61,25 +71,25 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
 
 <main>
   <article class="ep lead" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep17-part1.jpg" src="videos/ep17-part1-circulating-supply.mp4"></video>
+    <a class="thumb" href="watch/circulating-supply/" aria-label="Watch: What Is Circulating Supply? Crypto Supply Explained | Keiko Explains Lightchain"><img src="posters/ep17-part1.jpg" alt="" loading="eager"></a>
     <div class="info">
       <span class="tag">Episode 17 · Part 1</span><span class="len">2:59</span>
-      <h2>Keiko Explains Circulating Supply</h2>
+      <h2><a href="watch/circulating-supply/">Keiko Explains Circulating Supply</a></h2>
       <p>Professor Keiko takes the stage. Why don't CoinMarketCap and CoinGecko agree? Keiko walks through what circulating supply really is, how it differs from total and max supply, why it matters, whether it moves the price, who decides what counts, and how to check the chain yourself. Not financial advice.</p>
     </div>
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep17-part2.jpg" src="videos/ep17-part2-market-cap-fdv.mp4"></video>
+    <a class="thumb" href="watch/market-cap-fdv/" aria-label="Watch: Market Cap vs FDV Explained: Crypto Basics | Keiko Explains Lightchain"><img src="posters/ep17-part2.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 17 · Part 2</span><span class="len">2:24</span>
-      <h2>Keiko Explains Market Cap and FDV</h2>
+      <h2><a href="watch/market-cap-fdv/">Keiko Explains Market Cap and FDV</a></h2>
       <p>Professor Keiko is back for part two. Market cap, why a low price doesn't mean cheap, what FDV is, how unlocks and vesting work, and what a burn does to supply, all wrapped up in one quick recap. Don't trust the numbers on any one site. Verify them on the chain. Not financial advice.</p>
     </div>
   </article>
 
   <article class="ep" data-cat="extra">
-    <video controls preload="metadata" poster="posters/x06.jpg" src="videos/x06-proof-of-intelligence.mp4"></video>
+    <video controls preload="metadata" poster="posters/x06.jpg" src="videos/x06-proof-of-intelligence.mp4?v=ecb2e2b009"></video>
     <div class="info">
       <span class="tag x">Extra</span><span class="len">2:27</span>
       <h2>Keiko – Proof of Intelligence</h2>
@@ -133,10 +143,10 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep11.jpg" src="videos/ep11-developer-api.mp4"></video>
+    <a class="thumb" href="watch/developer-api/" aria-label="Watch: Lightchain AI Developer API Explained in Plain English | Keiko Explains"><img src="posters/ep11.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 11</span><span class="len">1:53</span>
-      <h2>Keiko Explains the Lightchain Developer API</h2>
+      <h2><a href="watch/developer-api/">Keiko Explains the Lightchain Developer API</a></h2>
       <p>What an API is, in plain English, and why Lightchain's Developer API is a big deal: apps built for ChatGPT's format can switch to Lightchain by changing two settings, every answer is a job on chain, and it's all paid in LCAI.</p>
     </div>
   </article>
@@ -160,10 +170,10 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep08.jpg" src="videos/ep08-lightchain-partnerships.mp4"></video>
+    <a class="thumb" href="watch/lightchain-partnerships/" aria-label="Watch: Lightchain AI Partnerships: 10 Kinds of Businesses That Could Use It | Keiko Explains"><img src="posters/ep08.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 8</span><span class="len">2:32</span>
-      <h2>Keiko Explains Lightchain Partnerships</h2>
+      <h2><a href="watch/lightchain-partnerships/">Keiko Explains Lightchain Partnerships</a></h2>
       <p>"When partnerships?" Ten real kinds of businesses that could plug in Lightchain agents, from cafés and clinics to banks, games and other blockchains, and why every one adds more A.I. jobs and more LCAI being used.</p>
     </div>
   </article>
@@ -186,18 +196,18 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
     </div>
   </article>
   <article class="ep" data-cat="extra">
-    <video controls preload="metadata" poster="posters/x04.jpg" src="videos/x04-orca-claus-christmas.mp4"></video>
+    <a class="thumb" href="watch/orca-claus-christmas/" aria-label="Watch: Orca Claus Christmas | Lightchain AI Community Cartoon"><img src="posters/x04.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag x">Extra</span><span class="len">0:57</span>
-      <h2>Orca Claus Christmas</h2>
+      <h2><a href="watch/orca-claus-christmas/">Orca Claus Christmas</a></h2>
       <p>HO HO HO! Orca Claus flies his dolphin sleigh over town and showers it with LCAI. Merry Christmas, Lightchain nation!</p>
     </div>
   </article>
   <article class="ep" data-cat="extra">
-    <video controls preload="metadata" poster="posters/x03.jpg" src="videos/x03-lightchain-rally.mp4"></video>
+    <a class="thumb" href="watch/lightchain-rally/" aria-label="Watch: Keiko&#x27;s Lightchain AI Rally | LCAI Community Video"><img src="posters/x03.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag x">Extra</span><span class="len">0:56</span>
-      <h2>Keiko's Lightchain Rally</h2>
+      <h2><a href="watch/lightchain-rally/">Keiko's Lightchain Rally</a></h2>
       <p>Keiko takes the podium and the crowd answers. What's the coin? LCAI! What's the chain? Lightchain!</p>
     </div>
   </article>
@@ -220,10 +230,10 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep04.jpg" src="videos/ep04-lightchain-studio.mp4"></video>
+    <a class="thumb" href="watch/lightchain-studio/" aria-label="Watch: Lightchain Studio Explained: Build on Lightchain AI | Keiko Explains"><img src="posters/ep04.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 4</span><span class="len">1:50</span>
-      <h2>Lightchain Studio</h2>
+      <h2><a href="watch/lightchain-studio/">Lightchain Studio</a></h2>
       <p>What the Lightchain IDE is and what it can do: a free workshop app with a built-in AI helper, wallet, and one-click launch.</p>
     </div>
   </article>
@@ -238,27 +248,27 @@ footer{padding:24px 6vw 40px;font-size:14px;opacity:.75;border-top:1px solid rgb
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep02.jpg" src="videos/ep02-how-to-buy-lcai.mp4"></video>
+    <a class="thumb" href="watch/how-to-buy-lcai/" aria-label="Watch: How to Buy LCAI on the Official Lightchain AI Bridge | Keiko Explains"><img src="posters/ep02.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 2</span><span class="len">2:22</span>
-      <h2>How to Buy LCAI</h2>
+      <h2><a href="watch/how-to-buy-lcai/">How to Buy LCAI</a></h2>
       <p>Step by step on the official bridge, bridge.lightchain.ai: from ETH to LCAI on Lightchain in one transaction.</p>
     </div>
   </article>
 
   <article class="ep" data-cat="series">
-    <video controls preload="metadata" poster="posters/ep01.jpg" src="videos/ep01-what-is-lightchain.mp4"></video>
+    <a class="thumb" href="watch/what-is-lightchain/" aria-label="Watch: What Is Lightchain AI (LCAI)? Explained in Plain English | Keiko Explains"><img src="posters/ep01.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag">Episode 1</span><span class="len">2:32</span>
-      <h2>What is Lightchain?</h2>
+      <h2><a href="watch/what-is-lightchain/">What is Lightchain?</a></h2>
       <p>What Lightchain AI is and what it can be used for, for people brand new to it.</p>
     </div>
   </article>
   <article class="ep" data-cat="extra">
-    <video controls preload="metadata" poster="posters/x02.jpg" src="videos/x02-happy-birthday-lightchain.mp4"></video>
+    <a class="thumb" href="watch/happy-birthday-lightchain/" aria-label="Watch: Happy 2nd Birthday, Lightchain AI! | Keiko the Orca"><img src="posters/x02.jpg" alt="" loading="lazy"></a>
     <div class="info">
       <span class="tag x">Extra</span><span class="len">0:05</span>
-      <h2>Happy Birthday Lightchain!</h2>
+      <h2><a href="watch/happy-birthday-lightchain/">Happy Birthday Lightchain!</a></h2>
       <p>Keiko and friends celebrate Lightchain's 2nd birthday under the sea.</p>
     </div>
   </article>
