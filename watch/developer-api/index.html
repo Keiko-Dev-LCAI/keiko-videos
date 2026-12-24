@@ -46,12 +46,16 @@ h1{margin:12px 0 10px;color:#fff;font-size:clamp(24px,2.1vw,36px);line-height:1.
 .about p{margin:0 0 18px;font-size:17px}
 .btn{display:inline-block;margin:0 8px 10px 0;font-weight:700;color:#fff;text-decoration:none;border:1px solid #5B4BFF;border-radius:99px;padding:9px 18px}
 .btn.main{background:linear-gradient(90deg,#5B4BFF,#DD00AC);border-color:transparent}
+.about .share{margin:0 0 4px;font-size:15px}
+.words{grid-column:1/-1;border:1px solid rgba(204,206,239,.25);border-radius:14px;padding:0 18px}
+.words summary{cursor:pointer;padding:12px 0;font-weight:700;color:#fff}
+.words p{margin:0 0 14px;font-size:17px}
 .more{margin-top:14px;padding-top:16px;border-top:1px solid rgba(204,206,239,.15);display:grid;gap:12px}
 .more a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:700}
 .more a:hover,.more a:focus{text-decoration:underline}
 .more img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
 footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgba(204,206,239,.15)}
-@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 170px)*16/9))) minmax(280px,1fr)}}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 250px)*16/9))) minmax(280px,1fr)}}
 </style>
 </head>
 <body>
@@ -67,12 +71,21 @@ footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgb
     <p>Keiko explains what an API is and how an app can get answers from Lightchain AI. Every answer is a job on the blockchain, paid for in LCAI.</p>
     <a class="btn main" href="https://www.youtube.com/@KeikoDevLCAI" target="_blank" rel="noopener">KeikoDev on YouTube</a>
     <a class="btn" href="https://www.youtube.com/watch?v=5zyHZFhkKLc" target="_blank" rel="noopener">Open this video on YouTube</a>
+    <a class="btn" href="../../videos/ep11-developer-api.mp4?v=a8e3916496" download="keiko-developer-api.mp4" aria-label="Download Keiko Explains the Lightchain Developer API, 39 MB">Download (39 MB)</a>
+    <p class="share">Free to share, please credit @KeikoDevLCAI</p>
     <nav class="more" aria-label="More videos">
+      <a href="../what-the-aivm-can-do/"><img src="../../posters/ep10.jpg" alt="">What the AIVM Can Do | Keiko Explains Lightchain AI</a>
+      <a href="../pow-vs-pos-vs-poi/"><img src="../../posters/ep09.jpg" alt="">Proof of Work vs Proof of Stake vs Proof of Intelligence | Keiko Explains Lightchain AI</a>
       <a href="../lightchain-partnerships/"><img src="../../posters/ep08.jpg" alt="">Lightchain AI Partnerships: 10 Kinds of Businesses That Could Use It | Keiko Explains</a>
-      <a href="../orca-claus-christmas/"><img src="../../posters/x04.jpg" alt="">Orca Claus Christmas | Lightchain AI Community Cartoon</a>
-      <a href="../lightchain-rally/"><img src="../../posters/x03.jpg" alt="">Keiko&#x27;s Lightchain AI Rally | LCAI Community Video</a>
     </nav>
   </section>
+  <details class="words">
+    <summary>Read the words in this video</summary>
+    <p>Mr. Keiko, what&#x27;s this Developer API thing everyone&#x27;s talking about? Well son, you&#x27;ve come to the right orca. Let me explain! First, what does API even mean? It stands for Application Programming Interface. Big words, simple idea. Think of a waiter. You don&#x27;t walk into the kitchen. You order from the menu, and the waiter brings your food back.</p>
+    <p>An API is that waiter for apps. One app places an order, and another sends back the answer. Lightchain&#x27;s Developer API lets any app order answers from Lightchain&#x27;s AI. The app sends a question, a worker on the network answers it, and the answer comes right back. Every answer is a job on the blockchain, with a receipt anyone can check.</p>
+    <p>Proof it really came from the network. Each answer is paid in LCAI, from a balance the app tops up ahead of time. Here&#x27;s the big part: it speaks the same language as ChatGPT. A huge number of apps are already built for ChatGPT&#x27;s format, and any of them could switch to Lightchain in minutes. No rebuild. Just change two settings, the address and the key, and they&#x27;re running on Lightchain.</p>
+    <p>Chatbots, helpers, games, business tools, all of them could plug in. Every app that plugs in means more questions, more jobs for workers, and more LCAI being used. And it&#x27;s live right now, on mainnet. Whoa, so any app can use Lightchain? One front door, any app, every answer on chain. That&#x27;s the Developer API! See you in the deep!</p>
+  </details>
 </main>
 <footer>Made by KeikoDev. Community videos, not official Lightchain content. Not financial advice. Always check facts at <a href="https://lightchain.ai" target="_blank" rel="noopener noreferrer">lightchain.ai</a> and never share your secret wallet words with anyone.</footer>
 </body>

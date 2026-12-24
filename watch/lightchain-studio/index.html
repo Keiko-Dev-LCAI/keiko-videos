@@ -46,12 +46,16 @@ h1{margin:12px 0 10px;color:#fff;font-size:clamp(24px,2.1vw,36px);line-height:1.
 .about p{margin:0 0 18px;font-size:17px}
 .btn{display:inline-block;margin:0 8px 10px 0;font-weight:700;color:#fff;text-decoration:none;border:1px solid #5B4BFF;border-radius:99px;padding:9px 18px}
 .btn.main{background:linear-gradient(90deg,#5B4BFF,#DD00AC);border-color:transparent}
+.about .share{margin:0 0 4px;font-size:15px}
+.words{grid-column:1/-1;border:1px solid rgba(204,206,239,.25);border-radius:14px;padding:0 18px}
+.words summary{cursor:pointer;padding:12px 0;font-weight:700;color:#fff}
+.words p{margin:0 0 14px;font-size:17px}
 .more{margin-top:14px;padding-top:16px;border-top:1px solid rgba(204,206,239,.15);display:grid;gap:12px}
 .more a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:700}
 .more a:hover,.more a:focus{text-decoration:underline}
 .more img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
 footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgba(204,206,239,.15)}
-@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 170px)*16/9))) minmax(280px,1fr)}}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 250px)*16/9))) minmax(280px,1fr)}}
 </style>
 </head>
 <body>
@@ -67,12 +71,21 @@ footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgb
     <p>Keiko explains Lightchain Studio, the free, open source coding app for building on Lightchain AI. It has a built-in AI helper and wallet, and runs on Mac, Windows and Linux.</p>
     <a class="btn main" href="https://www.youtube.com/@KeikoDevLCAI" target="_blank" rel="noopener">KeikoDev on YouTube</a>
     <a class="btn" href="https://www.youtube.com/watch?v=4LuCyueYAZk" target="_blank" rel="noopener">Open this video on YouTube</a>
+    <a class="btn" href="../../videos/ep04-lightchain-studio.mp4?v=08aa5c9df2" download="keiko-lightchain-studio.mp4" aria-label="Download Lightchain Studio, 36 MB">Download (36 MB)</a>
+    <p class="share">Free to share, please credit @KeikoDevLCAI</p>
     <nav class="more" aria-label="More videos">
-      <a href="../how-to-buy-lcai/"><img src="../../posters/ep02.jpg" alt="">How to Buy LCAI on the Official Lightchain AI Bridge | Keiko Explains</a>
+      <a href="../api-workers/"><img src="../../posters/ep03.jpg" alt="">API Workers on Lightchain AI | Keiko Explains</a>
+      <a href="../how-to-buy-lcai/"><img src="../../posters/ep02.jpg" alt="">How to Buy Lightchain AI (LCAI) on the Official Bridge | Keiko Explains</a>
       <a href="../what-is-lightchain/"><img src="../../posters/ep01.jpg" alt="">What Is Lightchain AI (LCAI)? Explained in Plain English | Keiko Explains</a>
-      <a href="../happy-birthday-lightchain/"><img src="../../posters/x02.jpg" alt="">Happy 2nd Birthday, Lightchain AI! | Keiko the Orca</a>
     </nav>
   </section>
+  <details class="words">
+    <summary>Read the words in this video</summary>
+    <p>Hi! Today we&#x27;re going to learn what the Lightchain IDE is and what it can do. First, what&#x27;s an IDE? It&#x27;s just a workshop app for building software, with all your tools in one place. On Lightchain, people build smart contracts: little programs that live on the blockchain, like a vending machine that runs itself. Normally, building one means juggling lots of different tools. Lightchain Studio puts them all on one workbench.</p>
+    <p>The star of the show is a built-in AI helper. Tell it what you want in plain words, and it writes the code for you. And you stay the boss. It shows you every change it wants to make, and you say yes or no. Your helper runs on Lightchain&#x27;s own AI network, and your requests stay encrypted along the way. There&#x27;s a wallet built right in, so you can connect MetaMask and others without leaving the workshop.</p>
+    <p>When your program is ready, you can test it and launch it onto Lightchain, right from the app. Everything you&#x27;ve launched shows up in a handy list, with links to look it up on Lightscan. Getting started is four steps: connect a wallet, grab free test LCAI from the faucet, add a few credits, and ask your first question. It starts on testnet, a practice playground, so you can learn without spending real money.</p>
+    <p>It&#x27;s free, it&#x27;s open source, and it doesn&#x27;t track you. It works on Mac, Windows and Linux. Download it from Lightchain&#x27;s official GitHub page. Never built anything before? Studio is a friendly place to start. And that&#x27;s Lightchain Studio! See you in the deep!</p>
+  </details>
 </main>
 <footer>Made by KeikoDev. Community videos, not official Lightchain content. Not financial advice. Always check facts at <a href="https://lightchain.ai" target="_blank" rel="noopener noreferrer">lightchain.ai</a> and never share your secret wallet words with anyone.</footer>
 </body>

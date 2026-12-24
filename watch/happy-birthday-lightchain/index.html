@@ -46,12 +46,16 @@ h1{margin:12px 0 10px;color:#fff;font-size:clamp(24px,2.1vw,36px);line-height:1.
 .about p{margin:0 0 18px;font-size:17px}
 .btn{display:inline-block;margin:0 8px 10px 0;font-weight:700;color:#fff;text-decoration:none;border:1px solid #5B4BFF;border-radius:99px;padding:9px 18px}
 .btn.main{background:linear-gradient(90deg,#5B4BFF,#DD00AC);border-color:transparent}
+.about .share{margin:0 0 4px;font-size:15px}
+.words{grid-column:1/-1;border:1px solid rgba(204,206,239,.25);border-radius:14px;padding:0 18px}
+.words summary{cursor:pointer;padding:12px 0;font-weight:700;color:#fff}
+.words p{margin:0 0 14px;font-size:17px}
 .more{margin-top:14px;padding-top:16px;border-top:1px solid rgba(204,206,239,.15);display:grid;gap:12px}
 .more a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:700}
 .more a:hover,.more a:focus{text-decoration:underline}
 .more img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
 footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgba(204,206,239,.15)}
-@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 170px)*16/9))) minmax(280px,1fr)}}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 250px)*16/9))) minmax(280px,1fr)}}
 </style>
 </head>
 <body>
@@ -67,10 +71,12 @@ footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgb
     <p>Keiko the Orca and friends wish Lightchain AI a happy 2nd birthday under the sea. A 5-second cartoon clip.</p>
     <a class="btn main" href="https://www.youtube.com/@KeikoDevLCAI" target="_blank" rel="noopener">KeikoDev on YouTube</a>
     <a class="btn" href="https://www.youtube.com/watch?v=EmLTZSYbu08" target="_blank" rel="noopener">Open this video on YouTube</a>
+    <a class="btn" href="../../videos/x02-happy-birthday-lightchain.mp4?v=0e9a130092" download="keiko-happy-birthday-lightchain.mp4" aria-label="Download Happy Birthday Lightchain!, 2 MB">Download (2 MB)</a>
+    <p class="share">Free to share, please credit @KeikoDevLCAI</p>
     <nav class="more" aria-label="More videos">
-      <a href="../circulating-supply/"><img src="../../posters/ep17-part1.jpg" alt="">What Is Circulating Supply? Crypto Supply Explained | Keiko Explains Lightchain</a>
-      <a href="../market-cap-fdv/"><img src="../../posters/ep17-part2.jpg" alt="">Market Cap vs FDV Explained: Crypto Basics | Keiko Explains Lightchain</a>
-      <a href="../developer-api/"><img src="../../posters/ep11.jpg" alt="">Lightchain AI Developer API Explained in Plain English | Keiko Explains</a>
+      <a href="../aivm-explainer/"><img src="../../posters/x01.jpg" alt="">The Lightchain AIVM in 50 Seconds | Keiko the Orca Explains Lightchain AI</a>
+      <a href="../why-price-can-drop-while-volume-rises/"><img src="../../posters/ep18.jpg" alt="">Why Price Can Drop While Volume Rises | Keiko Explains Lightchain AI</a>
+      <a href="../agent-betty/"><img src="../../posters/x07.jpg" alt="">Meet Agent Betty: an AI Office Manager on Lightchain AI | Demo</a>
     </nav>
   </section>
 </main>

@@ -46,12 +46,16 @@ h1{margin:12px 0 10px;color:#fff;font-size:clamp(24px,2.1vw,36px);line-height:1.
 .about p{margin:0 0 18px;font-size:17px}
 .btn{display:inline-block;margin:0 8px 10px 0;font-weight:700;color:#fff;text-decoration:none;border:1px solid #5B4BFF;border-radius:99px;padding:9px 18px}
 .btn.main{background:linear-gradient(90deg,#5B4BFF,#DD00AC);border-color:transparent}
+.about .share{margin:0 0 4px;font-size:15px}
+.words{grid-column:1/-1;border:1px solid rgba(204,206,239,.25);border-radius:14px;padding:0 18px}
+.words summary{cursor:pointer;padding:12px 0;font-weight:700;color:#fff}
+.words p{margin:0 0 14px;font-size:17px}
 .more{margin-top:14px;padding-top:16px;border-top:1px solid rgba(204,206,239,.15);display:grid;gap:12px}
 .more a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:700}
 .more a:hover,.more a:focus{text-decoration:underline}
 .more img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}
 footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgba(204,206,239,.15)}
-@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 170px)*16/9))) minmax(280px,1fr)}}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,min(70vw,calc((100vh - 250px)*16/9))) minmax(280px,1fr)}}
 </style>
 </head>
 <body>
@@ -67,12 +71,23 @@ footer{padding:14px 3vw 18px;font-size:14px;opacity:.75;border-top:1px solid rgb
     <p>Keiko the Orca explains what Lightchain AI is, what its coin LCAI is used for, and what you can try today. It is made for people who are brand new to Lightchain.</p>
     <a class="btn main" href="https://www.youtube.com/@KeikoDevLCAI" target="_blank" rel="noopener">KeikoDev on YouTube</a>
     <a class="btn" href="https://www.youtube.com/watch?v=qxgpqeYnxOA" target="_blank" rel="noopener">Open this video on YouTube</a>
+    <a class="btn" href="../../videos/ep01-what-is-lightchain.mp4?v=bb2bc84948" download="keiko-what-is-lightchain.mp4" aria-label="Download What is Lightchain?, 64 MB">Download (64 MB)</a>
+    <p class="share">Free to share, please credit @KeikoDevLCAI</p>
     <nav class="more" aria-label="More videos">
       <a href="../happy-birthday-lightchain/"><img src="../../posters/x02.jpg" alt="">Happy 2nd Birthday, Lightchain AI! | Keiko the Orca</a>
-      <a href="../circulating-supply/"><img src="../../posters/ep17-part1.jpg" alt="">What Is Circulating Supply? Crypto Supply Explained | Keiko Explains Lightchain</a>
-      <a href="../market-cap-fdv/"><img src="../../posters/ep17-part2.jpg" alt="">Market Cap vs FDV Explained: Crypto Basics | Keiko Explains Lightchain</a>
+      <a href="../aivm-explainer/"><img src="../../posters/x01.jpg" alt="">The Lightchain AIVM in 50 Seconds | Keiko the Orca Explains Lightchain AI</a>
+      <a href="../why-price-can-drop-while-volume-rises/"><img src="../../posters/ep18.jpg" alt="">Why Price Can Drop While Volume Rises | Keiko Explains Lightchain AI</a>
     </nav>
   </section>
+  <details class="words">
+    <summary>Read the words in this video</summary>
+    <p>Hi, I&#x27;m Keiko the Orca! New here? In the next few minutes I&#x27;ll show you what Lightchain AI is, and what you can actually do with it. You&#x27;ve probably used AI chatbots. Right now most of them belong to a few giant companies that set the prices, make the rules, and can see everything you type. Lightchain asks a simple question: what if AI belonged to everyone instead?</p>
+    <p>To do that, it uses a blockchain. Think of it as a public notebook shared by thousands of computers, so nobody can secretly change it. Lightchain&#x27;s blockchain is built especially for AI, and it went live on May 7th, 2026. The AI part is called the AIVM. Picture a giant shared brain made of computers from people all over the world.</p>
+    <p>Those computers are called nodes, run by regular people at home. Every time a node answers a question, its owner earns a little LCAI. LCAI is Lightchain&#x27;s own coin. It pays for the AI and rewards the people who keep the network running. And who&#x27;s in charge? The community! LCAI holders vote on big decisions, and every vote is recorded for all to see.</p>
+    <p>So what can you actually use Lightchain for? Lots! Chat with AI without handing your personal details to a big tech company. Get help staying safe in crypto, like checking whether a token or website is a scam before you touch it. Learn new things with AI tutors, or let AI explain tricky stuff like smart contracts in plain English.</p>
+    <p>Soon, AI agents, little AI helpers with their own wallets, will be able to do jobs and pay for their own work. Businesses and creators can build apps on Lightchain for health, finance, games, art, and more, with AI that&#x27;s open and fair. Want to jump in? Try the free community apps, run your own node, vote on proposals, or build your own app with free tools.</p>
+    <p>One safety tip from me: only use official links like lightchain.ai, and never share your secret wallet words with anyone. That&#x27;s Lightchain: AI that&#x27;s open, fair, and owned by the people who use it. Come swim with us. See you in the deep!</p>
+  </details>
 </main>
 <footer>Made by KeikoDev. Community videos, not official Lightchain content. Not financial advice. Always check facts at <a href="https://lightchain.ai" target="_blank" rel="noopener noreferrer">lightchain.ai</a> and never share your secret wallet words with anyone.</footer>
 </body>
