@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Small Light</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="An animated short, 4 min. Every night, a few of Keiko's coins go missing.">
+<link rel="icon" href="../assets/symbol.png">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="One Small Light">
+<meta property="og:description" content="An animated short, 4 min. Every night, a few of Keiko's coins go missing.">
+<meta property="og:url" content="https://keiko-dev-lcai.github.io/keiko-videos/one-small-light/">
+<meta property="og:image" content="https://keiko-dev-lcai.github.io/keiko-videos/one-small-light/title.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Inter;src:url(../assets/Inter-Regular.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../assets/Inter-Bold.ttf);font-weight:700}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#222;font:400 clamp(18px,1.35vw,24px)/1.45 Inter,system-ui,sans-serif}
+.screen{background:#000}
+.film{position:relative;margin:0 auto;aspect-ratio:16/9;max-width:calc((100vh - 170px)*16/9)}
+.film img,.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
+.play svg{position:absolute;left:50%;top:50%;width:clamp(64px,8.6%,120px);transform:translate(-50%,-50%);transition:transform .15s}
+.play:hover svg{transform:translate(-50%,-50%) scale(1.08)}
+.play:focus-visible{outline:4px solid #fff;outline-offset:-8px}
+.time{position:absolute;right:1.7%;bottom:2.2%;padding:.1em .7em;border-radius:6px;background:#000;color:#fff;font-weight:700;pointer-events:none}
+main{padding:28px clamp(20px,4.3vw,80px) 48px}
+h1{margin:0;color:#111;font-size:1.75em;line-height:1.2}
+h2{margin:1.2em 0 .3em;color:#111;font-size:1em}
+p{margin:.7em 0 0}
+ul{margin:0;padding:0;list-style:none}
+li{margin:.25em 0 0}
+.small{margin-top:.3em;color:#666;font-size:.86em}
+.credits{margin-top:1.6em;color:#666;font-size:.78em}
+@media(max-width:600px),(max-height:500px){.film{max-width:none}}
+</style>
+</head>
+<body>
+<div class="screen"><div class="film">
+  <img src="title.jpg" alt="Keiko the Orca and his little girl at home with a small chest of coins">
+  <button class="play" type="button" aria-label="Play One Small Light"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="60" fill="#fff"/><path d="M40 28v64l57-32z" fill="#222"/></svg></button>
+  <span class="time">3:46</span>
+  <noscript><iframe src="https://www.youtube-nocookie.com/embed/zCNoPsXa0oQ?rel=0" title="One Small Light" allow="encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
+</div></div>
+<main>
+  <h1>One Small Light</h1>
+  <p class="small">An animated short · 4 min · Family</p>
+  <p>Every night, a few of Keiko's coins go missing. One night Keiko follows his little girl to the dark side of town and finds out who she's been helping. Years later, when she needs help the most, someone who never forgot her kindness is there to give it back.</p>
+  <h2>Characters</h2>
+  <ul>
+    <li>Keiko, a dad with a big heart</li>
+    <li>Keiko's daughter, who can't walk past someone in trouble</li>
+    <li>The kid in the grey beanie, whose mom is sick</li>
+  </ul>
+  <p class="credits">Piano samples: Salamander Grand Piano by Alexander Holm (CC BY)<br>Harp samples: tonejs-instruments (CC BY)</p>
+</main>
+<script>
+document.querySelector('.play').addEventListener('click', function () {
+  var frame = document.createElement('iframe');
+  frame.src = 'https://www.youtube-nocookie.com/embed/zCNoPsXa0oQ?autoplay=1&playsinline=1&rel=0';
+  frame.title = 'One Small Light';
+  frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.allowFullscreen = true;
+  document.querySelector('.film').replaceChildren(frame);
+  frame.focus();
+});
+</script>
+</body>
+</html>
